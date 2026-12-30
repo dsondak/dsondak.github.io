@@ -19,7 +19,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a Research and Development Software Engineer in the Integrated Multiphysics group at Dassault Syst&egrave;mes
+I am a Research and Development Software Engineering Manager in the Integrated Multiphysics group at Dassault Syst&egrave;mes
 Simulia Corp.  Prior to this, I was a Lecturer in Computational Science in the Institute for Applied Computational Science
 (IACS) at Harvard University where I conducted research and taught classes. My research is at the intersection of applied
 mathematics, physics, and machine learning with an emphasis on fluid mechanics and multiscale phenomena. At IACS, I taught
